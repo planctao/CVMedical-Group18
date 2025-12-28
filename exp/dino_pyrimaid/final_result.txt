@@ -1,0 +1,2 @@
+Best Val Acc: 0.9242
+Test Acc: 0.9006

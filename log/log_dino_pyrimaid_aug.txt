@@ -1,0 +1,53 @@
+nohup: ignoring input
+/root/dinov2/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/root/dinov2/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/dinov2/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+/root/./MedicalCV/dino_effcient_pyrimaid_aug.py:171: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state_dict = torch.load(DINO_WEIGHTS_PATH, map_location='cpu')
+/root/./MedicalCV/dino_effcient_pyrimaid_aug.py:253: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler()
+Running on device: cuda
+Scanning dataset...
+Train: 7010, Val: 1002, Test: 2003
+Building Model...
+Initializing EfficientNet-B0...
+Loading DINOv2 from local...
+Starting training for 40 epochs...
+/root/./MedicalCV/dino_effcient_pyrimaid_aug.py:263: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+[Ep 01] T_Loss: 1.2363 T_Acc: 0.7207 | V_Loss: 1.0517 V_Acc: 0.8253
+[Ep 02] T_Loss: 1.0398 T_Acc: 0.8094 | V_Loss: 0.9609 V_Acc: 0.8293
+[Ep 03] T_Loss: 0.9720 T_Acc: 0.8369 | V_Loss: 0.9015 V_Acc: 0.8593
+[Ep 04] T_Loss: 0.9245 T_Acc: 0.8539 | V_Loss: 0.9594 V_Acc: 0.8333
+[Ep 05] T_Loss: 0.8859 T_Acc: 0.8769 | V_Loss: 0.9099 V_Acc: 0.8443
+[Ep 06] T_Loss: 0.8461 T_Acc: 0.8923 | V_Loss: 0.8721 V_Acc: 0.8733
+[Ep 07] T_Loss: 0.8323 T_Acc: 0.8969 | V_Loss: 0.8269 V_Acc: 0.8952
+[Ep 08] T_Loss: 0.8091 T_Acc: 0.9086 | V_Loss: 0.8915 V_Acc: 0.8733
+[Ep 09] T_Loss: 0.7837 T_Acc: 0.9255 | V_Loss: 0.8556 V_Acc: 0.8792
+[Ep 10] T_Loss: 0.7731 T_Acc: 0.9245 | V_Loss: 0.8508 V_Acc: 0.8842
+[Ep 11] T_Loss: 0.7542 T_Acc: 0.9342 | V_Loss: 0.8292 V_Acc: 0.9012
+[Ep 12] T_Loss: 0.7397 T_Acc: 0.9399 | V_Loss: 0.8410 V_Acc: 0.8982
+[Ep 13] T_Loss: 0.7200 T_Acc: 0.9495 | V_Loss: 0.8427 V_Acc: 0.8852
+[Ep 14] T_Loss: 0.7080 T_Acc: 0.9528 | V_Loss: 0.8067 V_Acc: 0.9102
+[Ep 15] T_Loss: 0.6926 T_Acc: 0.9599 | V_Loss: 0.8334 V_Acc: 0.8962
+[Ep 16] T_Loss: 0.6948 T_Acc: 0.9581 | V_Loss: 0.8053 V_Acc: 0.9102
+[Ep 17] T_Loss: 0.6749 T_Acc: 0.9672 | V_Loss: 0.8226 V_Acc: 0.8972
+[Ep 18] T_Loss: 0.6695 T_Acc: 0.9685 | V_Loss: 0.8062 V_Acc: 0.9112
+[Ep 19] T_Loss: 0.6665 T_Acc: 0.9719 | V_Loss: 0.8138 V_Acc: 0.9062
+[Ep 20] T_Loss: 0.6593 T_Acc: 0.9730 | V_Loss: 0.8073 V_Acc: 0.9022
+[Ep 21] T_Loss: 0.6480 T_Acc: 0.9786 | V_Loss: 0.8287 V_Acc: 0.8962
+[Ep 22] T_Loss: 0.6447 T_Acc: 0.9789 | V_Loss: 0.7965 V_Acc: 0.9212
+[Ep 23] T_Loss: 0.6374 T_Acc: 0.9823 | V_Loss: 0.8198 V_Acc: 0.9052
+[Ep 24] T_Loss: 0.6288 T_Acc: 0.9854 | V_Loss: 0.8259 V_Acc: 0.9052
+[Ep 25] T_Loss: 0.6288 T_Acc: 0.9854 | V_Loss: 0.8002 V_Acc: 0.9162
+[Ep 26] T_Loss: 0.6370 T_Acc: 0.9826 | V_Loss: 0.7951 V_Acc: 0.9112
+[Ep 27] T_Loss: 0.6202 T_Acc: 0.9899 | V_Loss: 0.7972 V_Acc: 0.9132
+[Ep 28] T_Loss: 0.6278 T_Acc: 0.9866 | V_Loss: 0.8048 V_Acc: 0.9162
+[Ep 29] T_Loss: 0.6176 T_Acc: 0.9913 | V_Loss: 0.7960 V_Acc: 0.9152
+[Ep 30] T_Loss: 0.6170 T_Acc: 0.9919 | V_Loss: 0.8085 V_Acc: 0.9102
+[Ep 31] T_Loss: 0.6138 T_Acc: 0.9923 | V_Loss: 0.7959 V_Acc: 0.9182
+[Ep 32] T_Loss: 0.6119 T_Acc: 0.9924 | V_Loss: 0.7899 V_Acc: 0.9162
+[Ep 33] T_Loss: 0.6088 T_Acc: 0.9936 | V_Loss: 0.7943 V_Acc: 0.9172

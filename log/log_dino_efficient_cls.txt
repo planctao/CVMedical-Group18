@@ -1,0 +1,61 @@
+nohup: ignoring input
+/root/dinov2/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/root/dinov2/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/dinov2/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+/root/./MedicalCV/dino_efficient_cls.py:174: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state_dict = torch.load(DINO_WEIGHTS_PATH, map_location='cpu')
+/root/./MedicalCV/dino_efficient_cls.py:240: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = GradScaler()
+Using device: cuda
+Initializing Hybrid Model...
+Loading EfficientNet-B0...
+Loading DINOv2 from local: /root/dinov2...
+DINOv2 weights loaded.
+Total trainable parameters: 5651075
+Starting training on cuda...
+/root/./MedicalCV/dino_efficient_cls.py:258: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+[Epoch 01] Train Loss: 1.1837 Acc: 0.7452 | Val Loss: 1.0041 Acc: 0.8293
+[Epoch 02] Train Loss: 1.0258 Acc: 0.8187 | Val Loss: 0.9004 Acc: 0.8733
+[Epoch 03] Train Loss: 0.9496 Acc: 0.8491 | Val Loss: 0.8869 Acc: 0.8752
+[Epoch 04] Train Loss: 0.9096 Acc: 0.8636 | Val Loss: 0.8896 Acc: 0.8633
+[Epoch 05] Train Loss: 0.8794 Acc: 0.8807 | Val Loss: 0.8711 Acc: 0.8743
+[Epoch 06] Train Loss: 0.8415 Acc: 0.8957 | Val Loss: 0.8415 Acc: 0.8902
+[Epoch 07] Train Loss: 0.8248 Acc: 0.9053 | Val Loss: 0.8432 Acc: 0.8892
+[Epoch 08] Train Loss: 0.8151 Acc: 0.9078 | Val Loss: 0.8947 Acc: 0.8603
+[Epoch 09] Train Loss: 0.7848 Acc: 0.9197 | Val Loss: 0.8098 Acc: 0.8932
+[Epoch 10] Train Loss: 0.7764 Acc: 0.9261 | Val Loss: 0.8657 Acc: 0.8762
+[Epoch 11] Train Loss: 0.7455 Acc: 0.9387 | Val Loss: 0.8127 Acc: 0.8982
+[Epoch 12] Train Loss: 0.7301 Acc: 0.9494 | Val Loss: 0.8007 Acc: 0.9032
+[Epoch 13] Train Loss: 0.7197 Acc: 0.9524 | Val Loss: 0.8508 Acc: 0.8902
+[Epoch 14] Train Loss: 0.7195 Acc: 0.9504 | Val Loss: 0.8234 Acc: 0.8892
+[Epoch 15] Train Loss: 0.7085 Acc: 0.9552 | Val Loss: 0.8232 Acc: 0.9092
+[Epoch 16] Train Loss: 0.6921 Acc: 0.9655 | Val Loss: 0.8127 Acc: 0.9092
+[Epoch 17] Train Loss: 0.6780 Acc: 0.9715 | Val Loss: 0.8544 Acc: 0.8982
+[Epoch 18] Train Loss: 0.6690 Acc: 0.9746 | Val Loss: 0.8459 Acc: 0.8982
+[Epoch 19] Train Loss: 0.6672 Acc: 0.9748 | Val Loss: 0.8307 Acc: 0.8962
+[Epoch 20] Train Loss: 0.6543 Acc: 0.9809 | Val Loss: 0.8103 Acc: 0.9082
+[Epoch 21] Train Loss: 0.6549 Acc: 0.9809 | Val Loss: 0.7990 Acc: 0.9132
+[Epoch 22] Train Loss: 0.6552 Acc: 0.9795 | Val Loss: 0.8028 Acc: 0.9142
+[Epoch 23] Train Loss: 0.6444 Acc: 0.9829 | Val Loss: 0.8080 Acc: 0.9092
+[Epoch 24] Train Loss: 0.6421 Acc: 0.9850 | Val Loss: 0.8091 Acc: 0.9092
+[Epoch 25] Train Loss: 0.6321 Acc: 0.9882 | Val Loss: 0.7886 Acc: 0.9192
+[Epoch 26] Train Loss: 0.6320 Acc: 0.9863 | Val Loss: 0.7947 Acc: 0.9162
+[Epoch 27] Train Loss: 0.6270 Acc: 0.9913 | Val Loss: 0.7942 Acc: 0.9162
+[Epoch 28] Train Loss: 0.6252 Acc: 0.9903 | Val Loss: 0.7957 Acc: 0.9112
+[Epoch 29] Train Loss: 0.6186 Acc: 0.9929 | Val Loss: 0.7983 Acc: 0.9202
+[Epoch 30] Train Loss: 0.6196 Acc: 0.9927 | Val Loss: 0.8021 Acc: 0.9132
+[Epoch 31] Train Loss: 0.6141 Acc: 0.9949 | Val Loss: 0.7865 Acc: 0.9192
+[Epoch 32] Train Loss: 0.6127 Acc: 0.9942 | Val Loss: 0.7888 Acc: 0.9162
+[Epoch 33] Train Loss: 0.6120 Acc: 0.9956 | Val Loss: 0.8009 Acc: 0.9132
+[Epoch 34] Train Loss: 0.6162 Acc: 0.9927 | Val Loss: 0.7877 Acc: 0.9202
+[Epoch 35] Train Loss: 0.6100 Acc: 0.9963 | Val Loss: 0.7900 Acc: 0.9222
+[Epoch 36] Train Loss: 0.6083 Acc: 0.9964 | Val Loss: 0.7863 Acc: 0.9132
+[Epoch 37] Train Loss: 0.6099 Acc: 0.9957 | Val Loss: 0.7802 Acc: 0.9222
+[Epoch 38] Train Loss: 0.6082 Acc: 0.9959 | Val Loss: 0.7881 Acc: 0.9232
+[Epoch 39] Train Loss: 0.6084 Acc: 0.9961 | Val Loss: 0.7813 Acc: 0.9162
+[Epoch 40] Train Loss: 0.6100 Acc: 0.9950 | Val Loss: 0.7910 Acc: 0.9192
+Training Done. Best Val Acc: 0.9232
